@@ -1,0 +1,37 @@
+{
+  "strategy_name": "PaperSafeStrategy",
+  "params": {
+    "max_open_trades": {
+      "max_open_trades": 1
+    },
+    "buy": {
+      "buy_adx": 18,
+      "buy_bbwidth": 0.016,
+      "buy_ema_fast": 15,
+      "buy_ema_slow": 81,
+      "buy_rsi": 65
+    },
+    "sell": {
+      "sell_ema_fast": 18,
+      "sell_ema_slow": 78,
+      "sell_rsi": 53
+    },
+    "roi": {
+      "0": 0.46,
+      "437": 0.196,
+      "761": 0.045,
+      "1063": 0
+    },
+    "stoploss": {
+      "stoploss": -0.283
+    },
+    "trailing": {
+      "trailing_stop": true,
+      "trailing_stop_positive": 0.278,
+      "trailing_stop_positive_offset": 0.361,
+      "trailing_only_offset_is_reached": false
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-02-13 09:31:01.409233+00:00"
+}

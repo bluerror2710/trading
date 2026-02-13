@@ -1,0 +1,104 @@
+2026-02-13 09:44:20,266 - freqtrade - INFO - freqtrade 2026.1
+fatal: bad revision 'HEAD'
+2026-02-13 09:44:22,057 - freqtrade.worker - INFO - Starting worker 2026.1
+2026-02-13 09:44:22,058 - freqtrade.configuration.load_config - INFO - Using config: freqtrade/config.paper.json ...
+2026-02-13 09:44:22,061 - freqtrade.loggers - INFO - Enabling colorized output.
+2026-02-13 09:44:22,061 - freqtrade.loggers - INFO - Logfile configured
+2026-02-13 09:44:22,061 - freqtrade.loggers - INFO - Verbosity set to 0
+2026-02-13 09:44:22,062 - freqtrade.configuration.configuration - INFO - Runmode set to dry_run.
+2026-02-13 09:44:22,062 - freqtrade.configuration.configuration - INFO - Dry run is enabled
+2026-02-13 09:44:22,063 - freqtrade.configuration.configuration - INFO - Using DB: "sqlite:///tradesv3.dryrun.sqlite"
+2026-02-13 09:44:22,063 - freqtrade.configuration.configuration - INFO - Using max_open_trades: 1 ...
+2026-02-13 09:44:22,063 - freqtrade.configuration.configuration - INFO - Using user-data directory: freqtrade ...
+2026-02-13 09:44:22,064 - freqtrade.configuration.configuration - INFO - Using data directory: freqtrade/data/binance ...
+2026-02-13 09:44:22,064 - freqtrade.exchange.check_exchange - INFO - Checking exchange...
+2026-02-13 09:44:22,072 - freqtrade.exchange.check_exchange - INFO - Exchange "binance" is officially supported by the Freqtrade development team.
+2026-02-13 09:44:22,073 - freqtrade.configuration.configuration - INFO - Using pairlist from configuration.
+2026-02-13 09:44:22,073 - freqtrade.exchange.exchange - INFO - Instance is running with dry_run enabled
+2026-02-13 09:44:22,074 - freqtrade.exchange.exchange - INFO - Using CCXT 4.5.37
+2026-02-13 09:44:22,074 - freqtrade.exchange.exchange - INFO - Applying additional ccxt config: {'options': {'defaultType': 'swap'}}
+2026-02-13 09:44:22,080 - freqtrade.exchange.exchange - INFO - Applying additional ccxt config: {'options': {'defaultType': 'swap'}}
+2026-02-13 09:44:22,087 - freqtrade.exchange.exchange - INFO - Using Exchange "Binance"
+2026-02-13 09:44:23,529 - freqtrade.resolvers.exchange_resolver - INFO - Using resolved exchange 'Binance'...
+2026-02-13 09:44:23,539 - freqtrade.resolvers.iresolver - INFO - Using resolved strategy PaperSafeStrategy from '/root/.openclaw/workspace/trading/freqtrade/strategies/PaperSafeStrategy.py'...
+2026-02-13 09:44:23,539 - freqtrade.strategy.hyper - INFO - Loading parameters from file freqtrade/strategies/PaperSafeStrategy.json
+2026-02-13 09:44:23,540 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'timeframe' with value from the configuration: 1h.
+2026-02-13 09:44:23,540 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'order_types' with value from the configuration: {'entry': 'limit', 'exit': 'limit', 'force_entry': 'market',
+'force_exit': 'market', 'emergency_exit': 'market', 'stoploss': 'market', 'stoploss_on_exchange': False}.
+2026-02-13 09:44:23,541 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'stake_currency' with value from the configuration: USDT.
+2026-02-13 09:44:23,541 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'stake_amount' with value from the configuration: 100.
+2026-02-13 09:44:23,541 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'unfilledtimeout' with value from the configuration: {'entry': 10, 'exit': 10, 'unit': 'minutes'}.
+2026-02-13 09:44:23,542 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'max_open_trades' with value from the configuration: 1.
+2026-02-13 09:44:23,542 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using minimal_roi: {'0': 0.46, '437': 0.196, '761': 0.045, '1063': 0}
+2026-02-13 09:44:23,542 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using timeframe: 1h
+2026-02-13 09:44:23,543 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stoploss: -0.283
+2026-02-13 09:44:23,543 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_stop: True
+2026-02-13 09:44:23,543 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_stop_positive: 0.278
+2026-02-13 09:44:23,543 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_stop_positive_offset: 0.361
+2026-02-13 09:44:23,544 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_only_offset_is_reached: False
+2026-02-13 09:44:23,544 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using use_custom_stoploss: False
+2026-02-13 09:44:23,544 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using process_only_new_candles: True
+2026-02-13 09:44:23,545 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using order_types: {'entry': 'limit', 'exit': 'limit', 'force_entry': 'market', 'force_exit': 'market', 
+'emergency_exit': 'market', 'stoploss': 'market', 'stoploss_on_exchange': False}
+2026-02-13 09:44:23,545 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using order_time_in_force: {'entry': 'GTC', 'exit': 'GTC'}
+2026-02-13 09:44:23,545 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stake_currency: USDT
+2026-02-13 09:44:23,546 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stake_amount: 100
+2026-02-13 09:44:23,546 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using startup_candle_count: 300
+2026-02-13 09:44:23,546 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using unfilledtimeout: {'entry': 10, 'exit': 10, 'unit': 'minutes'}
+2026-02-13 09:44:23,547 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using use_exit_signal: True
+2026-02-13 09:44:23,547 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using exit_profit_only: False
+2026-02-13 09:44:23,547 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using ignore_roi_if_entry_signal: False
+2026-02-13 09:44:23,547 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using exit_profit_offset: 0.0
+2026-02-13 09:44:23,548 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using disable_dataframe_checks: False
+2026-02-13 09:44:23,548 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using ignore_buying_expired_candle_after: 0
+2026-02-13 09:44:23,548 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using position_adjustment_enable: False
+2026-02-13 09:44:23,548 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using max_entry_position_adjustment: -1
+2026-02-13 09:44:23,549 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using max_open_trades: 1
+2026-02-13 09:44:23,549 - freqtrade.configuration.config_validation - INFO - Validating configuration ...
+2026-02-13 09:44:23,642 - freqtrade.wallets - INFO - Wallets synced.
+2026-02-13 09:44:23,753 - freqtrade.resolvers.iresolver - INFO - Using resolved pairlist StaticPairList from 
+'/root/.openclaw/workspace/trading/.venv/lib/python3.12/site-packages/freqtrade/plugins/pairlist/StaticPairList.py'...
+2026-02-13 09:44:23,754 - freqtrade.freqtradebot - INFO - Starting initial pairlist refresh
+2026-02-13 09:44:23,760 - freqtrade.plugins.pairlistmanager - INFO - Whitelist with 1 pairs: ['BTC/USDT:USDT']
+2026-02-13 09:44:23,761 - freqtrade.freqtradebot - INFO - Initial Pairlist refresh took 0.01s
+2026-02-13 09:44:23,762 - freqtrade.strategy.hyper - INFO - Strategy Parameter: buy_adx = 18
+2026-02-13 09:44:23,763 - freqtrade.strategy.hyper - INFO - Strategy Parameter: buy_bbwidth = 0.016
+2026-02-13 09:44:23,763 - freqtrade.strategy.hyper - INFO - Strategy Parameter: buy_ema_fast = 15
+2026-02-13 09:44:23,763 - freqtrade.strategy.hyper - INFO - Strategy Parameter: buy_ema_slow = 81
+2026-02-13 09:44:23,764 - freqtrade.strategy.hyper - INFO - Strategy Parameter: buy_rsi = 65
+2026-02-13 09:44:23,764 - freqtrade.strategy.hyper - INFO - Strategy Parameter: sell_ema_fast = 18
+2026-02-13 09:44:23,764 - freqtrade.strategy.hyper - INFO - Strategy Parameter: sell_ema_slow = 78
+2026-02-13 09:44:23,764 - freqtrade.strategy.hyper - INFO - Strategy Parameter: sell_rsi = 53
+2026-02-13 09:44:23,766 - freqtrade.resolvers.iresolver - INFO - Using resolved protection StoplossGuard from 
+'/root/.openclaw/workspace/trading/.venv/lib/python3.12/site-packages/freqtrade/plugins/protections/stoploss_guard.py'...
+2026-02-13 09:44:23,767 - freqtrade.resolvers.iresolver - INFO - Using resolved protection MaxDrawdown from 
+'/root/.openclaw/workspace/trading/.venv/lib/python3.12/site-packages/freqtrade/plugins/protections/max_drawdown_protection.py'...
+2026-02-13 09:44:23,768 - freqtrade.resolvers.iresolver - INFO - Using resolved protection CooldownPeriod from 
+'/root/.openclaw/workspace/trading/.venv/lib/python3.12/site-packages/freqtrade/plugins/protections/cooldown_period.py'...
+2026-02-13 09:44:23,769 - freqtrade.rpc.rpc_manager - INFO - Sending rpc message: {'type': status, 'status': 'running'}
+2026-02-13 09:44:23,769 - freqtrade.worker - INFO - Changing state to: RUNNING
+2026-02-13 09:44:23,779 - freqtrade.rpc.rpc_manager - INFO - Sending rpc message: {'type': warning, 'status': 'Dry run is enabled. All trades are simulated.'}
+2026-02-13 09:44:23,779 - freqtrade.rpc.rpc_manager - INFO - Sending rpc message: {'type': startup, 'status': "*Exchange:* `binance`\n*Stake per trade:* `100 USDT`\n*Minimum ROI:* `{'0': 0.46, '437': 
+0.196, '761': 0.045, '1063': 0}`\n*Trailing Stoploss:* `-0.283`\n*Position adjustment:* `Off`\n*Timeframe:* `1h`\n*Strategy:* `PaperSafeStrategy`"}
+2026-02-13 09:44:23,780 - freqtrade.rpc.rpc_manager - INFO - Sending rpc message: {'type': startup, 'status': "Searching for USDT pairs to buy and sell based on [{'StaticPairList': 
+'StaticPairList'}]"}
+2026-02-13 09:44:23,780 - freqtrade.rpc.rpc_manager - INFO - Sending rpc message: {'type': startup, 'status': 'Using Protections: \nStoplossGuard - Frequent Stoploss Guard, 2 stoplosses with profit < 
+0.00% within 48 candles.\nMaxDrawdown - Max drawdown protection, stop trading if drawdown is > 0.06 within 168 candles.\nCooldownPeriod - Cooldown period for 4 candles.'}
+/root/.openclaw/workspace/trading/freqtrade/strategies/PaperSafeStrategy.py:72: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  dataframe["bb_width"] = (dataframe["bb_upper"] - dataframe["bb_lower"]) / dataframe["close"]
+/root/.openclaw/workspace/trading/freqtrade/strategies/PaperSafeStrategy.py:75: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  dataframe["macd"] = macd["macd"]
+/root/.openclaw/workspace/trading/freqtrade/strategies/PaperSafeStrategy.py:76: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  dataframe["macdsignal"] = macd["macdsignal"]
+/root/.openclaw/workspace/trading/freqtrade/strategies/PaperSafeStrategy.py:77: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  dataframe["hour"] = dataframe["date"].dt.hour
+2026-02-13 09:44:28,783 - freqtrade.worker - INFO - Bot heartbeat. PID=550275, version='2026.1', state='RUNNING'
+2026-02-13 09:45:28,786 - freqtrade.worker - INFO - Bot heartbeat. PID=550275, version='2026.1', state='RUNNING'
+2026-02-13 09:46:28,789 - freqtrade.worker - INFO - Bot heartbeat. PID=550275, version='2026.1', state='RUNNING'
+2026-02-13 09:47:28,792 - freqtrade.worker - INFO - Bot heartbeat. PID=550275, version='2026.1', state='RUNNING'
+2026-02-13 09:48:28,794 - freqtrade.worker - INFO - Bot heartbeat. PID=550275, version='2026.1', state='RUNNING'
+2026-02-13 09:49:19,802 - freqtrade.commands.trade_commands - INFO - worker found ... calling exit
+2026-02-13 09:49:19,802 - freqtrade.rpc.rpc_manager - INFO - Sending rpc message: {'type': status, 'status': 'process died'}
+2026-02-13 09:49:19,803 - freqtrade.freqtradebot - INFO - Cleaning up modules ...
+2026-02-13 09:49:19,804 - freqtrade.rpc.rpc_manager - INFO - Cleaning up rpc modules ...
+2026-02-13 09:49:20,057 - freqtrade - INFO - SIGINT received, aborting ...
